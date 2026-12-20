@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#0F4C5C</color>
+    <color name="brand_secondary">#0D9488</color>
+    <color name="brand_surface">#F8FAFC</color>
+    <color name="brand_card">#FFFFFF</color>
+    <color name="brand_border">#CBD5E1</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="status_ok_bg">#ECFDF5</color>
+    <color name="status_ok_fg">#15803D</color>
+    <color name="status_warn_bg">#FFFBEB</color>
+    <color name="status_warn_fg">#B45309</color>
+    <color name="status_err_bg">#FEF2F2</color>
+    <color name="status_err_fg">#B91C1C</color>
+</resources>

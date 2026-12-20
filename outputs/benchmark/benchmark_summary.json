@@ -1,0 +1,177 @@
+{
+  "dataset_total": 154,
+  "dataset_ok": 145,
+  "dataset_err": [
+    {
+      "file": "PhieuQG.0050.jpg",
+      "err": [
+        "Không đúng mẫu phiếu THPT 2025 (phát hiện cấu trúc phiếu khác/120 câu: gap_dark=0.13, ncc_p2=0.20, ncc_p3=0.15)"
+      ]
+    },
+    {
+      "file": "PhieuQG.0051.jpg",
+      "err": [
+        "Không đúng mẫu phiếu THPT 2025 (phát hiện cấu trúc phiếu khác/120 câu: gap_dark=0.17, ncc_p2=0.60, ncc_p3=0.12)"
+      ]
+    },
+    {
+      "file": "PhieuQG.0083.png",
+      "err": [
+        "Không đúng mẫu phiếu THPT 2025 (phát hiện cấu trúc phiếu khác/120 câu: gap_dark=0.14, ncc_p2=0.20, ncc_p3=0.19)"
+      ]
+    },
+    {
+      "file": "PhieuQG.0085.png",
+      "err": [
+        "Không đúng mẫu phiếu THPT 2025 (phát hiện cấu trúc phiếu khác/120 câu: gap_dark=0.18, ncc_p2=0.60, ncc_p3=0.18)"
+      ]
+    },
+    {
+      "file": "PhieuQG.0094.jpg",
+      "err": [
+        "Không thể nhận diện phiếu trắc nghiệm THPT 2025 trong ảnh (chỉ khớp 0 đặc trưng)"
+      ]
+    },
+    {
+      "file": "PhieuQG.0095.jpg",
+      "err": [
+        "Không thể nhận diện phiếu trắc nghiệm THPT 2025 trong ảnh (chỉ khớp 0 đặc trưng)"
+      ]
+    },
+    {
+      "file": "PhieuQG.0104.jpg",
+      "err": [
+        "Không đúng mẫu phiếu THPT 2025 (phát hiện cấu trúc phiếu khác/120 câu: gap_dark=0.15, ncc_p2=0.17, ncc_p3=0.16)"
+      ]
+    },
+    {
+      "file": "PhieuQG.0123.jpg",
+      "err": [
+        "Không đúng mẫu phiếu THPT 2025 (phát hiện cấu trúc phiếu khác/120 câu: gap_dark=0.14, ncc_p2=0.20, ncc_p3=0.18)"
+      ]
+    },
+    {
+      "file": "PhieuQG.0137.jpg",
+      "err": [
+        "Không thể nhận diện phiếu trắc nghiệm THPT 2025 trong ảnh (chỉ khớp 8 đặc trưng)"
+      ]
+    }
+  ],
+  "dataset_warn_count": 72,
+  "avg_sec_per_image": 1.202,
+  "stress_benchmark": {
+    "num_reference_sheets": 5,
+    "conditions": [
+      {
+        "condition": "Xoay nghiêng +15°",
+        "align_rate": 100.0,
+        "p1_acc": 99.5,
+        "p2_acc": 100.0,
+        "p3_acc": 100.0,
+        "overall_acc": 99.74,
+        "sbd_acc": 100.0,
+        "mdt_acc": 100.0,
+        "avg_sec": 0.695
+      },
+      {
+        "condition": "Xoay ngang 90°",
+        "align_rate": 100.0,
+        "p1_acc": 100.0,
+        "p2_acc": 100.0,
+        "p3_acc": 100.0,
+        "overall_acc": 100.0,
+        "sbd_acc": 100.0,
+        "mdt_acc": 100.0,
+        "avg_sec": 0.717
+      },
+      {
+        "condition": "Xoay ngược 180°",
+        "align_rate": 100.0,
+        "p1_acc": 99.5,
+        "p2_acc": 99.38,
+        "p3_acc": 100.0,
+        "overall_acc": 99.49,
+        "sbd_acc": 100.0,
+        "mdt_acc": 100.0,
+        "avg_sec": 0.72
+      },
+      {
+        "condition": "Phối cảnh nghiêng (3D Tilt)",
+        "align_rate": 100.0,
+        "p1_acc": 99.0,
+        "p2_acc": 100.0,
+        "p3_acc": 100.0,
+        "overall_acc": 99.49,
+        "sbd_acc": 100.0,
+        "mdt_acc": 100.0,
+        "avg_sec": 0.678
+      },
+      {
+        "condition": "Cắt mất viền định vị (Crop)",
+        "align_rate": 100.0,
+        "p1_acc": 100.0,
+        "p2_acc": 100.0,
+        "p3_acc": 96.67,
+        "overall_acc": 99.74,
+        "sbd_acc": 100.0,
+        "mdt_acc": 100.0,
+        "avg_sec": 0.796
+      },
+      {
+        "condition": "Làm mờ (Gaussian Blur)",
+        "align_rate": 100.0,
+        "p1_acc": 99.0,
+        "p2_acc": 98.75,
+        "p3_acc": 100.0,
+        "overall_acc": 98.97,
+        "sbd_acc": 100.0,
+        "mdt_acc": 100.0,
+        "avg_sec": 0.706
+      },
+      {
+        "condition": "Nhiễu & vết bẩn (Noise + Specks)",
+        "align_rate": 100.0,
+        "p1_acc": 99.5,
+        "p2_acc": 100.0,
+        "p3_acc": 100.0,
+        "overall_acc": 99.74,
+        "sbd_acc": 80.0,
+        "mdt_acc": 100.0,
+        "avg_sec": 2.005
+      },
+      {
+        "condition": "Ánh sáng không đều / Bóng đổ",
+        "align_rate": 100.0,
+        "p1_acc": 100.0,
+        "p2_acc": 100.0,
+        "p3_acc": 100.0,
+        "overall_acc": 100.0,
+        "sbd_acc": 100.0,
+        "mdt_acc": 100.0,
+        "avg_sec": 1.113
+      },
+      {
+        "condition": "Bản in mờ / Tương phản thấp",
+        "align_rate": 100.0,
+        "p1_acc": 98.0,
+        "p2_acc": 98.12,
+        "p3_acc": 100.0,
+        "overall_acc": 98.21,
+        "sbd_acc": 100.0,
+        "mdt_acc": 80.0,
+        "avg_sec": 0.985
+      },
+      {
+        "condition": "Giấy nhăn nhẹ (Crumple Warp)",
+        "align_rate": 100.0,
+        "p1_acc": 98.5,
+        "p2_acc": 98.75,
+        "p3_acc": 100.0,
+        "overall_acc": 98.72,
+        "sbd_acc": 100.0,
+        "mdt_acc": 100.0,
+        "avg_sec": 2.091
+      }
+    ]
+  }
+}

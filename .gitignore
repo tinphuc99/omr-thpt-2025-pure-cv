@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Android / Gradle build artifacts (file .apk duoc phat hanh tai GitHub Releases)
+AndroidApp_OMR_THPT_2025/.gradle/
+AndroidApp_OMR_THPT_2025/.kotlin/
+AndroidApp_OMR_THPT_2025/build/
+AndroidApp_OMR_THPT_2025/app/build/
+AndroidApp_OMR_THPT_2025/local.properties
+*.apk
+*.aab
+*.ap_
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Release staging / temp outputs
+release_assets/
+outputs/single/
+outputs/tmp/
